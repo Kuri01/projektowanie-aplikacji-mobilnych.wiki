@@ -1,4 +1,4 @@
-## Opis do Zadania 3 - Intencje
+## Opis do Zadania 4 - Permanentne przechowywanie danych – struktury Internat Storage, External Storage, Shared Preferences
 
 **Poniżej link do branch z zadaniem:**
 
